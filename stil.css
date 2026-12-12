@@ -1,0 +1,166 @@
+:root {
+  --zemin: #f5f7fa;
+  --kart-zemin: #ffffff;
+  --yazi: #1f2933;
+  --yazi-soluk: #52606d;
+  --vurgu: #0f5c7a;
+  --vurgu-acik: #d9edf5;
+  --kenarlik: #d3dae1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--yazi);
+  background: var(--zemin);
+}
+
+.site-baslik {
+  padding: 2rem 1rem 1.5rem;
+  background: var(--vurgu);
+  color: #ffffff;
+  text-align: center;
+}
+
+.site-baslik h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1.8rem;
+}
+
+.site-baslik p {
+  margin: 0.25rem auto;
+  max-width: 60ch;
+}
+
+.yazar {
+  font-weight: 600;
+}
+
+.arac-cubugu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 1rem;
+  padding: 1rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.arama {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  flex: 1 1 220px;
+}
+
+.arama label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.arama input {
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  border: 1px solid var(--kenarlik);
+  border-radius: 6px;
+}
+
+.hafta-dugmeleri {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  flex: 2 1 320px;
+}
+
+.hafta-dugmeleri button {
+  padding: 0.45rem 0.9rem;
+  font-size: 0.95rem;
+  color: var(--vurgu);
+  background: var(--kart-zemin);
+  border: 1px solid var(--vurgu);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.hafta-dugmeleri button:hover,
+.hafta-dugmeleri button:focus-visible {
+  background: var(--vurgu-acik);
+}
+
+:focus-visible {
+  outline: 3px solid #e8a400;
+  outline-offset: 2px;
+}
+
+.kart-listesi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.25rem;
+  padding: 1rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.kart {
+  padding: 1.25rem;
+  background: var(--kart-zemin);
+  border: 1px solid var(--kenarlik);
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(31, 41, 51, 0.08);
+  overflow-wrap: anywhere;
+}
+
+.kart h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+  color: var(--vurgu);
+}
+
+.ingilizce {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 400;
+  font-style: italic;
+  color: var(--yazi-soluk);
+}
+
+.etiket {
+  display: inline-block;
+  margin: 0 0 0.75rem;
+  padding: 0.15rem 0.6rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--vurgu);
+  background: var(--vurgu-acik);
+  border-radius: 999px;
+}
+
+.kart p {
+  margin: 0 0 0.75rem;
+}
+
+.ornek {
+  padding-left: 0.75rem;
+  border-left: 3px solid var(--vurgu);
+  color: var(--yazi-soluk);
+  font-size: 0.95rem;
+}
+
+.site-alt {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--yazi-soluk);
+  border-top: 1px solid var(--kenarlik);
+}
+
+.site-alt p {
+  margin: 0;
+}
