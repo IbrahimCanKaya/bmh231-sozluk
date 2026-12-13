@@ -1,0 +1,210 @@
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "Alan adlarını sunucuların IP adreslerine çeviren sistemdir. İnsanlar isimle, bilgisayarlar sayıyla çalıştığı için bu çeviriye ihtiyaç vardır.",
+    "ornek": "Tarayıcıya bozok.edu.tr yazınca önce DNS sorgusu yapılır ve sitenin IP adresi bulunur."
+  },
+  {
+    "id": 2,
+    "terim": "HTTP",
+    "ingilizce": "HyperText Transfer Protocol",
+    "hafta": 3,
+    "tanim": "Tarayıcı ile sunucunun birbiriyle nasıl konuşacağını belirleyen istek ve yanıt kurallarıdır. İstemci bir istek gönderir, sunucu da buna bir yanıt döner.",
+    "ornek": "Bir siteye girdiğimizde tarayıcı GET isteği gönderir, sunucu da sayfanın HTML'ini yanıt olarak yollar."
+  },
+  {
+    "id": 3,
+    "terim": "Durum kodu",
+    "ingilizce": "Status Code",
+    "hafta": 3,
+    "tanim": "Sunucunun bir isteğe verdiği yanıtın sonucunu gösteren üç haneli sayıdır. 2xx başarılı, 4xx istemci hatası, 5xx sunucu hatası anlamına gelir.",
+    "ornek": "Var olmayan bir sayfayı açmaya çalışınca 404 Not Found kodu görürüz."
+  },
+  {
+    "id": 4,
+    "terim": "Git",
+    "ingilizce": "Version Control System",
+    "hafta": 4,
+    "tanim": "Dosyalardaki değişiklikleri zaman içinde kaydeden sürüm kontrol sistemidir. Hata yapınca eski sürüme dönmeyi ve birlikte çalışmayı kolaylaştırır.",
+    "ornek": "Ödevin her aşamasını Git ile kaydedersek sonradan bozulan bir dosyayı önceki hâline döndürebiliriz."
+  },
+  {
+    "id": 5,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Git'te yapılan değişikliklerin bir açıklama ile kaydedilmesidir. Her commit projenin o andaki durumunun bir fotoğrafı gibidir.",
+    "ornek": "git commit -m \"Kart yapısı eklendi\" komutu o ana kadarki değişiklikleri bu iletiyle kaydeder."
+  },
+  {
+    "id": 6,
+    "terim": "GitHub Pages",
+    "ingilizce": "GitHub Pages",
+    "hafta": 4,
+    "tanim": "GitHub'daki bir depodan statik web sitelerini ücretsiz olarak yayınlayan hizmettir. Depodaki HTML, CSS ve JavaScript dosyaları doğrudan internet adresine dönüşür.",
+    "ornek": "bmh231-sozluk deposundaki index.html dosyası kullaniciadi.github.io/bmh231-sozluk adresinde açılır."
+  },
+  {
+    "id": 7,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "Etiketleri yalnızca görünüm için değil, içeriğin anlamına uygun seçerek kullanmaktır. Tarayıcılar, arama motorları ve ekran okuyucular bu sayede sayfanın yapısını anlar.",
+    "ornek": "Sayfanın üst kısmı için header, ana içerik için main, alt kısım için footer etiketi kullanılır."
+  },
+  {
+    "id": 8,
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 5,
+    "tanim": "Öğeleri bir satır ya da sütun boyunca hizalamak ve aralarındaki boşluğu düzenlemek için kullanılan CSS yerleşim yöntemidir.",
+    "ornek": "Arama kutusu ile hafta düğmelerini yan yana dizip sığmayınca alt satıra geçirmek için flex-wrap kullanılır."
+  },
+  {
+    "id": 9,
+    "terim": "CSS Grid",
+    "ingilizce": "CSS Grid Layout",
+    "hafta": 5,
+    "tanim": "Sayfayı satır ve sütunlardan oluşan bir ızgara olarak düzenleyen CSS yerleşim yöntemidir. Birden çok sütunlu kart listeleri için çok uygundur.",
+    "ornek": "grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)) yazılan bir listede kartlar geniş ekranda yan yana, dar ekranda alt alta dizilir."
+  },
+  {
+    "id": 10,
+    "terim": "Değişken",
+    "ingilizce": "Variable",
+    "hafta": 6,
+    "tanim": "Programda bir değeri bir isimle saklamamızı sağlayan yapıdır. JavaScript'te let ile değişebilen, const ile sabit değerler tanımlanır.",
+    "ornek": "let hafta = 6; yazınca hafta adlı kutuya 6 değeri konur, sonra bu isimle kullanılır."
+  },
+  {
+    "id": 11,
+    "terim": "Fonksiyon",
+    "ingilizce": "Function",
+    "hafta": 6,
+    "tanim": "Bir işi yapan kod parçasına isim verip istediğimiz zaman çağırarak çalıştırmamızı sağlayan yapıdır. Aynı kodu tekrar tekrar yazmayı önler.",
+    "ornek": "kartOlustur adlı bir fonksiyonu 25 kavram için 25 kez çağırarak 25 kart üretmek."
+  },
+  {
+    "id": 12,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Veriyi anahtar ve değer çiftleri olarak yazan hafif bir veri biçimidir. İnsanlar için okunaklıdır, programlar için de kolay işlenir.",
+    "ornek": "kavramlar.json dosyasında her kavram terim, hafta ve tanim gibi alanlarla yazılır."
+  },
+  {
+    "id": 13,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "JavaScript'ten bir adrese istek gönderip yanıtı almayı sağlayan tarayıcı özelliğidir. Sayfayı yenilemeden sunucudan veri çekmek için kullanılır.",
+    "ornek": "Final projesinde fetch('kavramlar.json') ile kavram listesi sayfaya çekilir."
+  },
+  {
+    "id": 14,
+    "terim": "Promise",
+    "ingilizce": "Promise",
+    "hafta": 7,
+    "tanim": "Henüz bitmemiş bir işin sonunda başarılı ya da başarısız bir sonuç vereceğini söyleyen JavaScript nesnesidir. Asenkron işlemleri sıraya koymak için kullanılır.",
+    "ornek": "Sipariş fişi gibi düşünülebilir: yemek hazır olunca teslim edilir ya da hazırlanamazsa iptal bildirilir."
+  },
+  {
+    "id": 15,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Arayüzün tekrar kullanılabilen, kendi içinde bağımsız parçalarından her biridir. Frontend framework'leri sayfayı bu parçaları birleştirerek kurar.",
+    "ornek": "Kavram kartını tek bir bileşen olarak yazıp 25 kavram için aynısını tekrar kullanmak."
+  },
+  {
+    "id": 16,
+    "terim": "Frontend framework",
+    "ingilizce": "Frontend Framework",
+    "hafta": 9,
+    "tanim": "Kullanıcı arayüzünü düzenli ve ölçeklenebilir biçimde yazmak için hazır kurallar ve araçlar sunan kütüphane ya da çatıdır.",
+    "ornek": "React, Vue ve Angular, çok sayıda sayfa ve etkileşimi olan uygulamalarda tercih edilen framework'lerdir."
+  },
+  {
+    "id": 17,
+    "terim": "Sanal DOM",
+    "ingilizce": "Virtual DOM",
+    "hafta": 9,
+    "tanim": "Gerçek DOM'un bellekteki hafif bir kopyasıdır. Değişiklikler önce bu kopyada hesaplanır, sonra gerçek DOM'da yalnızca değişen kısımlar güncellenir.",
+    "ornek": "Listede sadece bir kartın metni değişince React tüm sayfayı değil yalnızca o kartı yeniler."
+  },
+  {
+    "id": 18,
+    "terim": "SSR",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sayfanın HTML'inin sunucuda hazırlanıp tarayıcıya hazır olarak gönderilmesidir. İçerik ilk yüklemede hemen görünür ve arama motorları sayfayı kolay okur.",
+    "ornek": "Bir haber sitesinde sayfa istendiğinde sunucu haberi HTML'e yerleştirip gönderir."
+  },
+  {
+    "id": 19,
+    "terim": "CSR",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sunucunun boş bir HTML iskeleti gönderip içeriğin tarayıcıda JavaScript ile oluşturulmasıdır. İlk açılış daha yavaş olabilir ama sayfa içi geçişler hızlıdır.",
+    "ornek": "Kartların JSON'dan JavaScript ile üretildiği sayfada Ctrl+U ile bakınca kartlar kaynakta görünmez."
+  },
+  {
+    "id": 20,
+    "terim": "SSG",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "Sayfaların yayına alınmadan önce, derleme sırasında önceden HTML olarak üretilmesidir. Hazır dosyalar doğrudan sunulduğu için çok hızlıdır.",
+    "ornek": "Bir blogdaki tüm yazı sayfalarının yayından önce tek seferde HTML dosyasına dönüştürülmesi."
+  },
+  {
+    "id": 21,
+    "terim": "Metaframework",
+    "ingilizce": "Metaframework",
+    "hafta": 10,
+    "tanim": "React ya da Vue gibi bir framework'ün üzerine kurulup yönlendirme ve render stratejisi seçimi gibi işleri hazır sunan çatıdır.",
+    "ornek": "Next.js, React üzerine kurulur ve sayfa bazında SSR ya da SSG seçmeye izin verir."
+  },
+  {
+    "id": 22,
+    "terim": "Backend",
+    "ingilizce": "Backend",
+    "hafta": 11,
+    "tanim": "Bir uygulamanın kullanıcıdan görünmeyen sunucu tarafıdır. Veriyi saklar, iş kurallarını uygular ve istemciye yanıt hazırlar.",
+    "ornek": "Giriş yaparken şifrenin doğru olup olmadığını kontrol eden kısım backend'dir."
+  },
+  {
+    "id": 23,
+    "terim": "REST API",
+    "ingilizce": "Representational State Transfer API",
+    "hafta": 11,
+    "tanim": "İstemci ile sunucunun HTTP üzerinden veri alışverişi yapmasını sağlayan bir arayüz tasarım yaklaşımıdır. Her kaynak bir adresle temsil edilir.",
+    "ornek": "Bir uygulamanın /api/kavramlar adresine GET isteği atıp kavram listesini JSON olarak alması."
+  },
+  {
+    "id": 24,
+    "terim": "Veritabanı",
+    "ingilizce": "Database",
+    "hafta": 11,
+    "tanim": "Uygulama verilerinin düzenli biçimde saklandığı ve sorgulanabildiği sistemdir. Backend, veriyi bu sistemden okur ve buraya yazar.",
+    "ornek": "Bir sözlük uygulamasında kavramların kayıtlı olduğu tablo veritabanında tutulur."
+  },
+  {
+    "id": 25,
+    "terim": "Node.js",
+    "ingilizce": "Node.js",
+    "hafta": 11,
+    "tanim": "JavaScript'in tarayıcı dışında, sunucuda çalışmasını sağlayan çalışma ortamıdır. Backend'i de JavaScript ile yazmaya imkân verir.",
+    "ornek": "Aynı JavaScript diliyle hem sayfadaki butonu hem de veriyi sunan sunucuyu yazabiliriz."
+  },
+  {
+    "id": 26,
+    "terim": "Middleware",
+    "ingilizce": "Middleware",
+    "hafta": 11,
+    "tanim": "Bir istek sunucuda asıl işleyiciye ulaşmadan önce araya giren ve kimlik doğrulama, kayıt tutma gibi ortak işleri yapan ara katmandır.",
+    "ornek": "Her istekte kullanıcının giriş yapıp yapmadığını kontrol eden bir fonksiyon middleware'dir."
+  }
+]
