@@ -73,6 +73,14 @@
   },
   {
     "id": 10,
+    "terim": "Responsive tasarım",
+    "ingilizce": "Responsive Design",
+    "hafta": 5,
+    "tanim": "Sayfanın ekran genişliğine göre kendini ayarlamasıdır. Aynı site hem telefonda hem bilgisayarda düzgün görünür.",
+    "ornek": "Kartlar geniş ekranda yan yana, telefonda tek sütunda alt alta dizilir."
+  },
+  {
+    "id": 11,
     "terim": "Değişken",
     "ingilizce": "Variable",
     "hafta": 6,
@@ -80,7 +88,7 @@
     "ornek": "let hafta = 6; yazınca hafta adlı kutuya 6 değeri konur, sonra bu isimle kullanılır."
   },
   {
-    "id": 11,
+    "id": 12,
     "terim": "Fonksiyon",
     "ingilizce": "Function",
     "hafta": 6,
@@ -88,7 +96,15 @@
     "ornek": "kartOlustur adlı bir fonksiyonu 25 kavram için 25 kez çağırarak 25 kart üretmek."
   },
   {
-    "id": 12,
+    "id": 13,
+    "terim": "Dizi",
+    "ingilizce": "Array",
+    "hafta": 6,
+    "tanim": "Birden fazla değeri sıra numarasıyla tek bir değişkende tutan JavaScript yapısıdır. Üzerinde filter ve forEach gibi yöntemlerle gezilebilir.",
+    "ornek": "Bütün kavramları bir dizide tutup içinden sadece Hafta 5'tekileri filter ile ayırmak."
+  },
+  {
+    "id": 14,
     "terim": "JSON",
     "ingilizce": "JavaScript Object Notation",
     "hafta": 7,
@@ -96,7 +112,7 @@
     "ornek": "kavramlar.json dosyasında her kavram terim, hafta ve tanim gibi alanlarla yazılır."
   },
   {
-    "id": 13,
+    "id": 15,
     "terim": "Fetch API",
     "ingilizce": "Fetch API",
     "hafta": 7,
@@ -104,7 +120,7 @@
     "ornek": "Final projesinde fetch('kavramlar.json') ile kavram listesi sayfaya çekilir."
   },
   {
-    "id": 14,
+    "id": 16,
     "terim": "Promise",
     "ingilizce": "Promise",
     "hafta": 7,
@@ -112,7 +128,15 @@
     "ornek": "Sipariş fişi gibi düşünülebilir: yemek hazır olunca teslim edilir ya da hazırlanamazsa iptal bildirilir."
   },
   {
-    "id": 15,
+    "id": 17,
+    "terim": "async/await",
+    "ingilizce": "async/await",
+    "hafta": 7,
+    "tanim": "Promise ile yazılan asenkron işleri sanki sırayla çalışan normal kod gibi yazmamızı sağlayan söz dizimidir. await, sonuç gelene kadar o satırda bekler.",
+    "ornek": "const yanit = await fetch('kavramlar.json'); yazınca dosya gelene kadar sonraki satıra geçilmez."
+  },
+  {
+    "id": 18,
     "terim": "REST API",
     "ingilizce": "Representational State Transfer API",
     "hafta": 7,
@@ -120,7 +144,7 @@
     "ornek": "GET /api/kavramlar isteği kavram listesini JSON olarak döndürür."
   },
   {
-    "id": 16,
+    "id": 19,
     "terim": "Bileşen",
     "ingilizce": "Component",
     "hafta": 9,
@@ -128,7 +152,7 @@
     "ornek": "Kavram kartını tek bir bileşen olarak yazıp 25 kavram için aynısını tekrar kullanmak."
   },
   {
-    "id": 17,
+    "id": 20,
     "terim": "Frontend framework",
     "ingilizce": "Frontend Framework",
     "hafta": 9,
@@ -136,7 +160,7 @@
     "ornek": "React, Vue ve Angular, çok sayıda sayfa ve etkileşimi olan uygulamalarda tercih edilen framework'lerdir."
   },
   {
-    "id": 18,
+    "id": 21,
     "terim": "Props",
     "ingilizce": "Props",
     "hafta": 9,
@@ -144,7 +168,15 @@
     "ornek": "ProjeKarti bileşenine props olarak proje bilgisi ve beğeni sayısı verilir."
   },
   {
-    "id": 19,
+    "id": 22,
+    "terim": "Durum",
+    "ingilizce": "State",
+    "hafta": 9,
+    "tanim": "Bir arayüzün o anki halini belirleyen veridir. Durum değişince arayüz de buna göre yeniden çizilir.",
+    "ornek": "Seçili hafta ve arama metni, listede hangi kartların görüneceğini belirleyen durumdur."
+  },
+  {
+    "id": 23,
     "terim": "SSR",
     "ingilizce": "Server-Side Rendering",
     "hafta": 10,
@@ -152,7 +184,7 @@
     "ornek": "Bir haber sitesinde sayfa istendiğinde sunucu haberi HTML'e yerleştirip gönderir."
   },
   {
-    "id": 20,
+    "id": 24,
     "terim": "CSR",
     "ingilizce": "Client-Side Rendering",
     "hafta": 10,
@@ -160,7 +192,7 @@
     "ornek": "Kartların JSON'dan JavaScript ile üretildiği sayfada Ctrl+U ile bakınca kartlar kaynakta görünmez."
   },
   {
-    "id": 21,
+    "id": 25,
     "terim": "SSG",
     "ingilizce": "Static Site Generation",
     "hafta": 10,
@@ -168,7 +200,7 @@
     "ornek": "Bir blogdaki tüm yazı sayfalarının yayından önce tek seferde HTML dosyasına dönüştürülmesi."
   },
   {
-    "id": 22,
+    "id": 26,
     "terim": "Metaframework",
     "ingilizce": "Metaframework",
     "hafta": 10,
@@ -176,7 +208,7 @@
     "ornek": "Next.js, React üzerine kurulur ve sayfa bazında SSR ya da SSG seçmeye izin verir."
   },
   {
-    "id": 23,
+    "id": 27,
     "terim": "Backend",
     "ingilizce": "Backend",
     "hafta": 11,
@@ -184,7 +216,7 @@
     "ornek": "Giriş yaparken şifrenin doğru olup olmadığını kontrol eden kısım backend'dir."
   },
   {
-    "id": 24,
+    "id": 28,
     "terim": "Node.js",
     "ingilizce": "Node.js",
     "hafta": 11,
@@ -192,7 +224,7 @@
     "ornek": "Aynı JavaScript diliyle hem sayfadaki butonu hem de veriyi sunan sunucuyu yazabiliriz."
   },
   {
-    "id": 25,
+    "id": 29,
     "terim": "Middleware",
     "ingilizce": "Middleware",
     "hafta": 11,
@@ -200,7 +232,23 @@
     "ornek": "Her istekte kullanıcının giriş yapıp yapmadığını kontrol eden bir fonksiyon middleware'dir."
   },
   {
-    "id": 26,
+    "id": 30,
+    "terim": "Yönlendirme",
+    "ingilizce": "Routing",
+    "hafta": 11,
+    "tanim": "Sunucuya gelen isteğin adresine ve yöntemine bakıp onu karşılayacak işlevi bulmaktır.",
+    "ornek": "GET /api/kavramlar isteği kavramları listeleyen işleve yönlendirilir."
+  },
+  {
+    "id": 31,
+    "terim": "ORM",
+    "ingilizce": "Object-Relational Mapping",
+    "hafta": 11,
+    "tanim": "Veritabanı tablolarını programlama dilinde nesneler gibi kullanmayı sağlayan katmandır. SQL yazmak yerine nesneler üzerinden işlem yapılır.",
+    "ornek": "Kavram.tumu() çağrısını ORM kendisi SQL sorgusuna çevirir."
+  },
+  {
+    "id": 32,
     "terim": "Veritabanı",
     "ingilizce": "Database",
     "hafta": 12,
