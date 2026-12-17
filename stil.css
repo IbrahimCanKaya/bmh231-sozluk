@@ -179,3 +179,8 @@ body {
   font-size: 0.95rem;
   color: var(--yazi-soluk);
 }
+
+.hafta-dugmeleri button.secili {
+  color: #ffffff;
+  background: var(--vurgu);
+}
