@@ -173,3 +173,9 @@ body {
 .site-alt p {
   margin: 0;
 }
+
+.sonuc-sayisi {
+  margin: 0 0 1rem;
+  font-size: 0.95rem;
+  color: var(--yazi-soluk);
+}
