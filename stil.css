@@ -6,6 +6,20 @@
   --vurgu: #0f5c7a;
   --vurgu-acik: #d9edf5;
   --kenarlik: #d3dae1;
+  --baslik-zemin: #0f5c7a;
+  --secili-yazi: #ffffff;
+}
+
+body.koyu {
+  --zemin: #11181f;
+  --kart-zemin: #1b242d;
+  --yazi: #e6ebf0;
+  --yazi-soluk: #a9b5c0;
+  --vurgu: #7cc4e0;
+  --vurgu-acik: #243845;
+  --kenarlik: #34424e;
+  --baslik-zemin: #0b3f55;
+  --secili-yazi: #0b1a22;
 }
 
 * {
@@ -23,7 +37,7 @@ body {
 
 .site-baslik {
   padding: 2rem 1rem 1.5rem;
-  background: var(--vurgu);
+  background: var(--baslik-zemin);
   color: #ffffff;
   text-align: center;
 }
@@ -69,6 +83,8 @@ body {
   font-size: 1rem;
   border: 1px solid var(--kenarlik);
   border-radius: 6px;
+  color: var(--yazi);
+  background: var(--kart-zemin);
 }
 
 .hafta-dugmeleri {
@@ -181,6 +197,22 @@ body {
 }
 
 .hafta-dugmeleri button.secili {
-  color: #ffffff;
+  color: var(--secili-yazi);
   background: var(--vurgu);
+}
+
+.tema-dugmesi {
+  margin-top: 0.75rem;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.95rem;
+  color: #ffffff;
+  background: transparent;
+  border: 1px solid #ffffff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.tema-dugmesi:hover,
+.tema-dugmesi:focus-visible {
+  background: rgba(255, 255, 255, 0.18);
 }
