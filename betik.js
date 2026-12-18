@@ -7,6 +7,7 @@ const sonucSayisi = document.getElementById("sonuc-sayisi");
 const kartKapsayici = document.getElementById("kart-listesi");
 const aramaKutusu = document.getElementById("arama-kutusu");
 const haftaDugmeleri = document.querySelectorAll(".hafta-dugmeleri button");
+const temaDugmesi = document.getElementById("tema-dugmesi");
 
 function kartOlustur(kavram) {
   const kart = document.createElement("article");
@@ -90,6 +91,12 @@ haftaDugmeleri.forEach(function (dugme) {
     });
     listeyiGuncelle();
   });
+});
+
+temaDugmesi.addEventListener("click", function () {
+  const koyu = document.body.classList.toggle("koyu");
+  temaDugmesi.textContent = koyu ? "Açık tema" : "Koyu tema";
+  temaDugmesi.setAttribute("aria-pressed", koyu);
 });
 
 kavramlariYukle();
